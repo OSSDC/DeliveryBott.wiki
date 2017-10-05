@@ -1,6 +1,6 @@
 
-Marius
-Peter
-Vince
-Brad
-Le
+- Marius
+- Peter
+- Vince
+- Brad
+- Le
